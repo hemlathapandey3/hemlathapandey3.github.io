@@ -5,3 +5,4 @@ dist-ssr
 .env
 .env.local
 .DS_Store
+# docs/ is intentionally NOT ignored — it's the built output committed for GitHub Pages
