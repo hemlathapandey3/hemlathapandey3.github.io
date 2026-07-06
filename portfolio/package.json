@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
-    "postbuild": "node -e \"require('fs').writeFileSync('docs/.nojekyll', '')\""
+    "postbuild": "node -e \"require('fs').writeFileSync('../docs/.nojekyll', '')\""
   },
   "dependencies": {
     "framer-motion": "^11.12.0",
